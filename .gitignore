@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+*.pyc
+images/
+models/yolov3.weights
+models/yolov3-tiny.weights
+pivision.db
+*.log
+heartbeat.log
+HEARTBEAT.md
+sessions/
+memory/
+state/
